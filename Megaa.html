@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Megaa</title>
+  <link rel="stylesheet" href="Megaa.css">
+
+</head>
+
+<body>
+  <div class="layout">
+   <aside class="layout--left-sidebar">
+  <svg viewBox="0 0 24 24" aria-hidden="true" width="24" height="24" fill="currentColor">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+  </svg>
+  
+  <div class="sidebar-menu">
+    <div class="sidebar-menu--item active">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+        <g>
+          <path d="M21.591 7.146L12.52 1.157c-.316-.21-.724-.21-1.04 0l-9.071 5.99c-.26.173-.409.456-.409.757v13.183c0 .502.418.913.929.913H9.14c.51 0 .929-.41.929-.913v-7.075h3.909v7.075c0 .502.417.913.928.913h6.165c.511 0 .929-.41.929-.913V7.904c0-.301-.158-.584-.408-.758z"></path>
+        </g>
+      </svg>
+      <span>Home</span>
+    </div>
+
+    <div class="sidebar-menu--item">
+      <a href="explore.html" class="sidebar-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+          <g>
+            <path d="M10.25 4.25c-3.314 0-6 2.686-6 6s2.686 6 6 6c1.657 0 3.155-.67 4.243-1.757 1.087-1.088 1.757-2.586 1.757-4.243 0-3.314-2.686-6-6-6zm-9 6c0-4.971 4.029-9 9-9s9 4.029 9 9c0 1.943-.617 3.744-1.664 5.215l4.475 4.474-2.122 2.122-4.474-4.475c-1.471 1.047-3.272 1.664-5.215 1.664-4.971 0-9-4.029-9-9z"></path>
+          </g>
+        </svg>
+        <span>Explore</span>
+      </a>
+    </div>
+
+    <div class="sidebar-menu--item">
+      <a href="message.html" style="display: flex; align-items: center; text-decoration: none; color: inherit;">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon" width="24" height="24">
+          <g>
+            <path d="M1.998 5.5c0-1.381 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.119 2.5 2.5v13c0 1.381-1.119 2.5-2.5 2.5h-15c-1.381 0-2.5-1.119-2.5-2.5v-13zm2.5-.5c-.276 0-.5.224-.5.5v2.764l8 3.638 8-3.636V5.5c0-.276-.224-.5-.5-.5h-15zm15.5 5.463l-8 3.636-8-3.638V18.5c0 .276.224.5.5.5h15c.276 0 .5-.224.5-.5v-8.037z"></path>
+          </g>
+        </svg>
+        <span style="margin-left: 10px;">Message</span>
+      </a>
+    </div>
+
+    <div class="sidebar-menu--item">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+        <g>
+          <path d="M7.471 21H.472l.029-1.027c.184-6.618 3.736-8.977 7-8.977.963 0 1.95.212 2.87.672-1.608 1.732-2.762 4.389-2.869 8.248l-.03 1.083zM9.616 9.27C10.452 8.63 11 7.632 11 6.5 11 4.57 9.433 3 7.5 3S4 4.57 4 6.5c0 1.132.548 2.13 1.384 2.77.589.451 1.317.73 2.116.73s1.527-.279 2.116-.73zm6.884 1.726c-3.264 0-6.816 2.358-7 8.977L9.471 21h14.057l-.029-1.027c-.184-6.618-3.736-8.977-7-8.977zm2.116-1.726C19.452 8.63 20 7.632 20 6.5 20 4.57 18.433 3 16.5 3S13 4.57 13 6.5c0 1.132.548 2.13 1.384 2.77.589.451 1.317.73 2.116.73s1.527-.279 2.116-.73z"></path>
+        </g>
+      </svg>
+      <span>Communities</span>
+    </div>
+
+<a href="profile.html" class="sidebar-menu--item">
+  <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+    <g>
+      <path d="M17.863 13.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44zM12 2C9.791 2 8 3.79 8 6s1.791 4 4 4 4-1.79 4-4-1.791-4-4-4z"></path>
+    </g>
+  </svg>
+  <span>Profile</span>
+</a>
+
+
+
+    <div class="sidebar-menu--item">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon">
+        <g>
+          <path d="M3.75 12c0-4.56 3.69-8.25 8.25-8.25s8.25 3.69 8.25 8.25-3.69 8.25-8.25 8.25S3.75 16.56 3.75 12zM12 1.75C6.34 1.75 1.75 6.34 1.75 12S6.34 22.25 12 22.25 22.25 17.66 22.25 12 17.66 1.75 12 1.75zm-4.75 11.5c.69 0 1.25-.56 1.25-1.25s-.56-1.25-1.25-1.25S6 11.31 6 12s.56 1.25 1.25 1.25zm9.5 0c.69 0 1.25-.56 1.25-1.25s-.56-1.25-1.25-1.25-1.25.56-1.25 1.25.56 1.25 1.25 1.25zM13.25 12c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25.56-1.25 1.25-1.25 1.25.56 1.25 1.25z"></path>
+        </g>
+      </svg>
+      <span>More</span>
+    </div>
+
+    <button type="button">post</button>
+    
+    <div class="allow-block">
+      <img src="data:image/jpeg;base64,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" alt="">
+      <div class="allow-content">
+        <div>
+          <div class="allow-name">
+            AYO
+          </div>
+          <div class="allow-author-slug">
+            @Ayomide-mi
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+
+    <main class="layout--main">
+
+      <div class="tweet">
+        <img class="tweet-author-logo"
+          src="data:image/jpeg;base64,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"
+          alt="Profile picture of the tweet author" />
+
+        <div class="search">
+          <input type="text" placeholder="What's happening guys!!" aria-label="Tweet input" />
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAM1BMVEXk5ueutLeqsbTn6eqpr7PJzc/j5ebf4eLZ3N2wtrnBxsjN0NLGysy6v8HT1tissra8wMNxTKO9AAAFDklEQVR4nO2d3XqDIAxAlfivoO//tEOZWzvbVTEpic252W3PF0gAIcsyRVEURVEURVEURVEURVEURVEURVEURVEURVEURflgAFL/AirAqzXO9R7XNBVcy9TbuMHmxjN6lr92cNVVLKEurVfK/zCORVvW8iUBnC02dj+Wpu0z0Y6QlaN5phcwZqjkOkK5HZyPAjkIjSO4fIdfcOwFKkJlX4zPu7Ha1tIcwR3wWxyFhRG6g4Je0YpSPDJCV8a2Sv2zd1O1x/2WMDZCwljH+clRrHfWCLGK8REMiql//2si5+DKWKcWeAGcFMzzNrXC/0TUwQ2s6+LhlcwjTMlYsUIQzPOCb7YBiyHopyLXIEKPEkI/TgeuiidK/R9FniUDOjRDpvm0RhqjMyyXNjDhCfIMYl1gGjIMIuYsnGEYRMRZOMMunaLVwpWRW008v6fYKDIzxCwVAeNSO90BJW6emelYBRF/kHpYGVaoxTDAaxOFsfP9y8hpJ4xd7gOcij7JNGQ1EYFgkPJa1jQEiYZXRaRINKxSDUW9n+FT82lSKadkiru9/4XPqSLWOekGPoY05TAvLm9orm+YWuwHoBHkZKijNBJGmeb61eL6Ff/6q7bLr7yvv3vKGhpDRjvgjGaPz+gUg6YgcvpyAR2FIZ9U6nEEyZRTovmEU32KichpGn7C17XrfyH9gK/c0CMP05HZIM2uf9sEveizKveBy9/6Qt7o89ne33D525cfcIMW6ab+TMEukQbQbu+xu7X3A9bChmWaCeAkG17bpntwXgWxHaMzGPmUaR5dQZiKqRVeUZ3047fi3nAu28h4CHxCsZAgmEH8Y27jJAhm8c+5RQzRQNVGhVFSfxOYIjp/pP7RxzjevYXVGf4eLt+BJ1vCuLuLkrgABgCGXZ2wik5uty+oBvNirI6mkzhAf4Gsb58Hcm67Jzd+KwD10BYPLL3e0MjvKrgAULnOfveF/O4N2Xb9BZom3gJes3F9X5Zze8/6Yt09b4CrqsEjUv8oFBaR2rl+6CZr2xVrp24o/WitBKuGrrpl1+bFkmK2qXTON4VpbdfLa7o7y/WdLxG7lm2Lqh2clOwTegbvc/vj2U78CwhA87Bn8G5Nk3eOb0Nsr9flz3sG78UUtue4kpv1xvjg3TMay62BMlTlP+vrOMnJsRmt/ze0jsfkPPYdAH57hK+34PeOyc8XIXu5xT2HsUkdZz+adwg8HGFfQ3K5jtDvbUiO4Di9/ywHGrL88pDizZ++oTp+an+SMX/ndymUCwmHMdO7yuOx83pUx/eEMU0AvxWndwgidAqOZ8ypCwdEfvvEo6D9HwpA8wzvmOJEqAg9ySu8g4x0Hb9hSB/BANEKJ+LbPBU0lzbAJs4xt1AoshKkUGQmiH8/jJ0gdhTTLmSegHlPE0oOdXALnqDjKYh3px//fSgSWG8UqfrrIICzYYSJXRr9BSPbpNzw7gBjKjKOYI7ReIGqQRIap5+5MdjyvuDkExvGeXSlONWZAP3/AZBwJohU7QJRGU+cTVH18ELmRPNBmibW6MT/k1b0XhdkRBvyT6SB6EYv/GvhSmRNpGngRULsAlxMCGNXp7w3FfdEbTEEDdLI9TdIKRUzUesa3I461ER8cpNT7gMRhpKmYVS9ELOgCUQsa4SsulciKiLbY+AnHD8cpuhISsnxpamI84sbDq9qYJgf8wiiOBrC7Ml7M7ZECCqKoiiKoiiKoiiKoijv5AvJxlZRyNWWLwAAAABJRU5ErkJggg=="
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">Becki [chris]</span>
+            <span class="tweet--author-slug">@becki</span>
+            <span class="tweet--publish-time">38m</span>
+          </div>
+          <p class="tweet--content">Abeg who get update make una share give us </p>
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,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"
+          alt="User avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">L E S E D I</span>
+            <span class="tweet--author-slug">@Hybrid</span>
+            <span class="tweet--publish-time">5h</span>
+          </div>
+          <p class="tweet--content">
+            If 60 seconds make a minute and 60 minutes make one hour, why can't 60 hours make one day?
+          </p>
+          <img class="tweet--image" src="https://pbs.twimg.com/media/GwDIJ51XwAA8HSR?format=jpg&name=360x360"
+            alt="Tweet content image" />
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKsVcI2Ews4pFSRS1RkMH2bBxUKvd2rqPPPQ&s"
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">𝓚𝓮𝓵𝓵𝔂 𝓑𝓸𝓷𝓲𝓽𝓸</span>
+            <span class="tweet--author-slug">@kellybonti</span>
+            <span class="tweet--publish-time">16h</span>
+          </div>
+
+          <p class="tweet--content">
+            Haaaa, this one go put Burna and especially Wizkid for depression ooo. $1.6M Lamborghini Revuelto 🥶🥶🥶
+          </p>
+
+          <img class="tweet--image"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTozWKUUqXvl5jhSM1VWyXyQa1a861dDrq0XQ&s"
+            alt="Lamborghini Revuelto" />
+        </div>
+      </div>
+
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAM1BMVEXk5ueutLeqsbTn6eqpr7PJzc/j5ebf4eLZ3N2wtrnBxsjN0NLGysy6v8HT1tissra8wMNxTKO9AAAFDklEQVR4nO2d3XqDIAxAlfivoO//tEOZWzvbVTEpic252W3PF0gAIcsyRVEURVEURVEURVEURVEURVEURVEURVEURVEURflgAFL/AirAqzXO9R7XNBVcy9TbuMHmxjN6lr92cNVVLKEurVfK/zCORVvW8iUBnC02dj+Wpu0z0Y6QlaN5phcwZqjkOkK5HZyPAjkIjSO4fIdfcOwFKkJlX4zPu7Ha1tIcwR3wWxyFhRG6g4Je0YpSPDJCV8a2Sv2zd1O1x/2WMDZCwljH+clRrHfWCLGK8REMiql//2si5+DKWKcWeAGcFMzzNrXC/0TUwQ2s6+LhlcwjTMlYsUIQzPOCb7YBiyHopyLXIEKPEkI/TgeuiidK/R9FniUDOjRDpvm0RhqjMyyXNjDhCfIMYl1gGjIMIuYsnGEYRMRZOMMunaLVwpWRW008v6fYKDIzxCwVAeNSO90BJW6emelYBRF/kHpYGVaoxTDAaxOFsfP9y8hpJ4xd7gOcij7JNGQ1EYFgkPJa1jQEiYZXRaRINKxSDUW9n+FT82lSKadkiru9/4XPqSLWOekGPoY05TAvLm9orm+YWuwHoBHkZKijNBJGmeb61eL6Ff/6q7bLr7yvv3vKGhpDRjvgjGaPz+gUg6YgcvpyAR2FIZ9U6nEEyZRTovmEU32KichpGn7C17XrfyH9gK/c0CMP05HZIM2uf9sEveizKveBy9/6Qt7o89ne33D525cfcIMW6ab+TMEukQbQbu+xu7X3A9bChmWaCeAkG17bpntwXgWxHaMzGPmUaR5dQZiKqRVeUZ3047fi3nAu28h4CHxCsZAgmEH8Y27jJAhm8c+5RQzRQNVGhVFSfxOYIjp/pP7RxzjevYXVGf4eLt+BJ1vCuLuLkrgABgCGXZ2wik5uty+oBvNirI6mkzhAf4Gsb58Hcm67Jzd+KwD10BYPLL3e0MjvKrgAULnOfveF/O4N2Xb9BZom3gJes3F9X5Zze8/6Yt09b4CrqsEjUv8oFBaR2rl+6CZr2xVrp24o/WitBKuGrrpl1+bFkmK2qXTON4VpbdfLa7o7y/WdLxG7lm2Lqh2clOwTegbvc/vj2U78CwhA87Bn8G5Nk3eOb0Nsr9flz3sG78UUtue4kpv1xvjg3TMay62BMlTlP+vrOMnJsRmt/ze0jsfkPPYdAH57hK+34PeOyc8XIXu5xT2HsUkdZz+adwg8HGFfQ3K5jtDvbUiO4Di9/ywHGrL88pDizZ++oTp+an+SMX/ndymUCwmHMdO7yuOx83pUx/eEMU0AvxWndwgidAqOZ8ypCwdEfvvEo6D9HwpA8wzvmOJEqAg9ySu8g4x0Hb9hSB/BANEKJ+LbPBU0lzbAJs4xt1AoshKkUGQmiH8/jJ0gdhTTLmSegHlPE0oOdXALnqDjKYh3px//fSgSWG8UqfrrIICzYYSJXRr9BSPbpNzw7gBjKjKOYI7ReIGqQRIap5+5MdjyvuDkExvGeXSlONWZAP3/AZBwJohU7QJRGU+cTVH18ELmRPNBmibW6MT/k1b0XhdkRBvyT6SB6EYv/GvhSmRNpGngRULsAlxMCGNXp7w3FfdEbTEEDdLI9TdIKRUzUesa3I461ER8cpNT7gMRhpKmYVS9ELOgCUQsa4SsulciKiLbY+AnHD8cpuhISsnxpamI84sbDq9qYJgf8wiiOBrC7Ml7M7ZECCqKoiiKoiiKoiiKoijv5AvJxlZRyNWWLwAAAABJRU5ErkJggg=="
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">winning mentality 🗝️🌟
+            </span>
+            <span class="tweet--author-slug">@deenyah</span>
+            <span class="tweet--publish-time">jul 19</span>
+          </div>
+          <p class="tweet--content">The Cost to japa
+
+            US - 38m
+            UK - 28m
+            Germany - 25m
+            France - 24m
+            Netherlands - 21m
+            Switzerland/Spain - 20m
+            Argentina, Mexico, Brazil- 17m
+
+            we can't even go anywhere anymore. </p>
+        </div>
+      </div>
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/jpeg;base64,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"
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">
+              Lola Okunrin
+            </span>
+            <span class="tweet--author-slug">@alex G</span>
+            <span class="tweet--publish-time">jul 19</span>
+          </div>
+          <p class="tweet--content">Davido’s father gave him $300,000 after his performance in a show. Way more than he
+            himself collected to perform at the show just for “I am proud of you”.
+
+            You know how many times Portable don swear for him papa online?
+          </p>
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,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"
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name"></span>
+            <span class="tweet--author-slug">@ayaonx</span>
+            <span class="tweet--publish-time">jul13</span>
+          </div>
+          <p class="tweet--content">Flirting with the chubby girl at the gym is like buying bitcoin in 2009</p>
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAM1BMVEXk5ueutLeqsbTn6eqpr7PJzc/j5ebf4eLZ3N2wtrnBxsjN0NLGysy6v8HT1tissra8wMNxTKO9AAAFDklEQVR4nO2d3XqDIAxAlfivoO//tEOZWzvbVTEpic252W3PF0gAIcsyRVEURVEURVEURVEURVEURVEURVEURVEURVEURflgAFL/AirAqzXO9R7XNBVcy9TbuMHmxjN6lr92cNVVLKEurVfK/zCORVvW8iUBnC02dj+Wpu0z0Y6QlaN5phcwZqjkOkK5HZyPAjkIjSO4fIdfcOwFKkJlX4zPu7Ha1tIcwR3wWxyFhRG6g4Je0YpSPDJCV8a2Sv2zd1O1x/2WMDZCwljH+clRrHfWCLGK8REMiql//2si5+DKWKcWeAGcFMzzNrXC/0TUwQ2s6+LhlcwjTMlYsUIQzPOCb7YBiyHopyLXIEKPEkI/TgeuiidK/R9FniUDOjRDpvm0RhqjMyyXNjDhCfIMYl1gGjIMIuYsnGEYRMRZOMMunaLVwpWRW008v6fYKDIzxCwVAeNSO90BJW6emelYBRF/kHpYGVaoxTDAaxOFsfP9y8hpJ4xd7gOcij7JNGQ1EYFgkPJa1jQEiYZXRaRINKxSDUW9n+FT82lSKadkiru9/4XPqSLWOekGPoY05TAvLm9orm+YWuwHoBHkZKijNBJGmeb61eL6Ff/6q7bLr7yvv3vKGhpDRjvgjGaPz+gUg6YgcvpyAR2FIZ9U6nEEyZRTovmEU32KichpGn7C17XrfyH9gK/c0CMP05HZIM2uf9sEveizKveBy9/6Qt7o89ne33D525cfcIMW6ab+TMEukQbQbu+xu7X3A9bChmWaCeAkG17bpntwXgWxHaMzGPmUaR5dQZiKqRVeUZ3047fi3nAu28h4CHxCsZAgmEH8Y27jJAhm8c+5RQzRQNVGhVFSfxOYIjp/pP7RxzjevYXVGf4eLt+BJ1vCuLuLkrgABgCGXZ2wik5uty+oBvNirI6mkzhAf4Gsb58Hcm67Jzd+KwD10BYPLL3e0MjvKrgAULnOfveF/O4N2Xb9BZom3gJes3F9X5Zze8/6Yt09b4CrqsEjUv8oFBaR2rl+6CZr2xVrp24o/WitBKuGrrpl1+bFkmK2qXTON4VpbdfLa7o7y/WdLxG7lm2Lqh2clOwTegbvc/vj2U78CwhA87Bn8G5Nk3eOb0Nsr9flz3sG78UUtue4kpv1xvjg3TMay62BMlTlP+vrOMnJsRmt/ze0jsfkPPYdAH57hK+34PeOyc8XIXu5xT2HsUkdZz+adwg8HGFfQ3K5jtDvbUiO4Di9/ywHGrL88pDizZ++oTp+an+SMX/ndymUCwmHMdO7yuOx83pUx/eEMU0AvxWndwgidAqOZ8ypCwdEfvvEo6D9HwpA8wzvmOJEqAg9ySu8g4x0Hb9hSB/BANEKJ+LbPBU0lzbAJs4xt1AoshKkUGQmiH8/jJ0gdhTTLmSegHlPE0oOdXALnqDjKYh3px//fSgSWG8UqfrrIICzYYSJXRr9BSPbpNzw7gBjKjKOYI7ReIGqQRIap5+5MdjyvuDkExvGeXSlONWZAP3/AZBwJohU7QJRGU+cTVH18ELmRPNBmibW6MT/k1b0XhdkRBvyT6SB6EYv/GvhSmRNpGngRULsAlxMCGNXp7w3FfdEbTEEDdLI9TdIKRUzUesa3I461ER8cpNT7gMRhpKmYVS9ELOgCUQsa4SsulciKiLbY+AnHD8cpuhISsnxpamI84sbDq9qYJgf8wiiOBrC7Ml7M7ZECCqKoiiKoiiKoiiKoijv5AvJxlZRyNWWLwAAAABJRU5ErkJggg=="
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">
+              Uforo🇳🇬🤎💫</span>
+            <span class="tweet--author-slug">@prettyblack_1ne</span>
+            <span class="tweet--publish-time">jul 19</span>
+          </div>
+          <p class="tweet--content">Forex oo
+            Yahoo oo
+            Handwork oo
+            Vendor oo
+            Aza man
+            I dey start all of them latest on Monday </p>
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/jpeg;base64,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"
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">
+              SEUÑ
+
+            </span>
+            <span class="tweet--author-slug">@@YKoluwaseun9
+            </span>
+            <span class="tweet--publish-time">21h</span>
+          </div>
+          <p class="tweet--content">Even phyno never came from a poor background, his great grandfather was Chinua
+            Achebe </p>
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2LQOxvf5kip00kqiakmh8HT1JJ3dDFLJv-Q&s"
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">We$t
+            </span>
+            <span class="tweet--author-slug">@flygodT</span>
+            <span class="tweet--publish-time">38m</span>
+          </div>
+          <p class="tweet--content">Which one be LAPO baby again 😭 </p>
+        </div>
+      </div>
+
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAM1BMVEXk5ueutLeqsbTn6eqpr7PJzc/j5ebf4eLZ3N2wtrnBxsjN0NLGysy6v8HT1tissra8wMNxTKO9AAAFDklEQVR4nO2d3XqDIAxAlfivoO//tEOZWzvbVTEpic252W3PF0gAIcsyRVEURVEURVEURVEURVEURVEURVEURVEURVEURflgAFL/AirAqzXO9R7XNBVcy9TbuMHmxjN6lr92cNVVLKEurVfK/zCORVvW8iUBnC02dj+Wpu0z0Y6QlaN5phcwZqjkOkK5HZyPAjkIjSO4fIdfcOwFKkJlX4zPu7Ha1tIcwR3wWxyFhRG6g4Je0YpSPDJCV8a2Sv2zd1O1x/2WMDZCwljH+clRrHfWCLGK8REMiql//2si5+DKWKcWeAGcFMzzNrXC/0TUwQ2s6+LhlcwjTMlYsUIQzPOCb7YBiyHopyLXIEKPEkI/TgeuiidK/R9FniUDOjRDpvm0RhqjMyyXNjDhCfIMYl1gGjIMIuYsnGEYRMRZOMMunaLVwpWRW008v6fYKDIzxCwVAeNSO90BJW6emelYBRF/kHpYGVaoxTDAaxOFsfP9y8hpJ4xd7gOcij7JNGQ1EYFgkPJa1jQEiYZXRaRINKxSDUW9n+FT82lSKadkiru9/4XPqSLWOekGPoY05TAvLm9orm+YWuwHoBHkZKijNBJGmeb61eL6Ff/6q7bLr7yvv3vKGhpDRjvgjGaPz+gUg6YgcvpyAR2FIZ9U6nEEyZRTovmEU32KichpGn7C17XrfyH9gK/c0CMP05HZIM2uf9sEveizKveBy9/6Qt7o89ne33D525cfcIMW6ab+TMEukQbQbu+xu7X3A9bChmWaCeAkG17bpntwXgWxHaMzGPmUaR5dQZiKqRVeUZ3047fi3nAu28h4CHxCsZAgmEH8Y27jJAhm8c+5RQzRQNVGhVFSfxOYIjp/pP7RxzjevYXVGf4eLt+BJ1vCuLuLkrgABgCGXZ2wik5uty+oBvNirI6mkzhAf4Gsb58Hcm67Jzd+KwD10BYPLL3e0MjvKrgAULnOfveF/O4N2Xb9BZom3gJes3F9X5Zze8/6Yt09b4CrqsEjUv8oFBaR2rl+6CZr2xVrp24o/WitBKuGrrpl1+bFkmK2qXTON4VpbdfLa7o7y/WdLxG7lm2Lqh2clOwTegbvc/vj2U78CwhA87Bn8G5Nk3eOb0Nsr9flz3sG78UUtue4kpv1xvjg3TMay62BMlTlP+vrOMnJsRmt/ze0jsfkPPYdAH57hK+34PeOyc8XIXu5xT2HsUkdZz+adwg8HGFfQ3K5jtDvbUiO4Di9/ywHGrL88pDizZ++oTp+an+SMX/ndymUCwmHMdO7yuOx83pUx/eEMU0AvxWndwgidAqOZ8ypCwdEfvvEo6D9HwpA8wzvmOJEqAg9ySu8g4x0Hb9hSB/BANEKJ+LbPBU0lzbAJs4xt1AoshKkUGQmiH8/jJ0gdhTTLmSegHlPE0oOdXALnqDjKYh3px//fSgSWG8UqfrrIICzYYSJXRr9BSPbpNzw7gBjKjKOYI7ReIGqQRIap5+5MdjyvuDkExvGeXSlONWZAP3/AZBwJohU7QJRGU+cTVH18ELmRPNBmibW6MT/k1b0XhdkRBvyT6SB6EYv/GvhSmRNpGngRULsAlxMCGNXp7w3FfdEbTEEDdLI9TdIKRUzUesa3I461ER8cpNT7gMRhpKmYVS9ELOgCUQsa4SsulciKiLbY+AnHD8cpuhISsnxpamI84sbDq9qYJgf8wiiOBrC7Ml7M7ZECCqKoiiKoiiKoiiKoijv5AvJxlZRyNWWLwAAAABJRU5ErkJggg=="
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">
+              $nip3r The Artist</span>
+            <span class="tweet--author-slug">@_Sniip3rr</span>
+            <span class="tweet--publish-time">jul15</span>
+          </div>
+          <p class="tweet--content">Zlatan go Dey tell you for all him new songs say he paid the price … you think say e
+            easy 😹😹 </p>
+        </div>
+      </div>
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAM1BMVEXk5ueutLeqsbTn6eqpr7PJzc/j5ebf4eLZ3N2wtrnBxsjN0NLGysy6v8HT1tissra8wMNxTKO9AAAFDklEQVR4nO2d3XqDIAxAlfivoO//tEOZWzvbVTEpic252W3PF0gAIcsyRVEURVEURVEURVEURVEURVEURVEURVEURVEURflgAFL/AirAqzXO9R7XNBVcy9TbuMHmxjN6lr92cNVVLKEurVfK/zCORVvW8iUBnC02dj+Wpu0z0Y6QlaN5phcwZqjkOkK5HZyPAjkIjSO4fIdfcOwFKkJlX4zPu7Ha1tIcwR3wWxyFhRG6g4Je0YpSPDJCV8a2Sv2zd1O1x/2WMDZCwljH+clRrHfWCLGK8REMiql//2si5+DKWKcWeAGcFMzzNrXC/0TUwQ2s6+LhlcwjTMlYsUIQzPOCb7YBiyHopyLXIEKPEkI/TgeuiidK/R9FniUDOjRDpvm0RhqjMyyXNjDhCfIMYl1gGjIMIuYsnGEYRMRZOMMunaLVwpWRW008v6fYKDIzxCwVAeNSO90BJW6emelYBRF/kHpYGVaoxTDAaxOFsfP9y8hpJ4xd7gOcij7JNGQ1EYFgkPJa1jQEiYZXRaRINKxSDUW9n+FT82lSKadkiru9/4XPqSLWOekGPoY05TAvLm9orm+YWuwHoBHkZKijNBJGmeb61eL6Ff/6q7bLr7yvv3vKGhpDRjvgjGaPz+gUg6YgcvpyAR2FIZ9U6nEEyZRTovmEU32KichpGn7C17XrfyH9gK/c0CMP05HZIM2uf9sEveizKveBy9/6Qt7o89ne33D525cfcIMW6ab+TMEukQbQbu+xu7X3A9bChmWaCeAkG17bpntwXgWxHaMzGPmUaR5dQZiKqRVeUZ3047fi3nAu28h4CHxCsZAgmEH8Y27jJAhm8c+5RQzRQNVGhVFSfxOYIjp/pP7RxzjevYXVGf4eLt+BJ1vCuLuLkrgABgCGXZ2wik5uty+oBvNirI6mkzhAf4Gsb58Hcm67Jzd+KwD10BYPLL3e0MjvKrgAULnOfveF/O4N2Xb9BZom3gJes3F9X5Zze8/6Yt09b4CrqsEjUv8oFBaR2rl+6CZr2xVrp24o/WitBKuGrrpl1+bFkmK2qXTON4VpbdfLa7o7y/WdLxG7lm2Lqh2clOwTegbvc/vj2U78CwhA87Bn8G5Nk3eOb0Nsr9flz3sG78UUtue4kpv1xvjg3TMay62BMlTlP+vrOMnJsRmt/ze0jsfkPPYdAH57hK+34PeOyc8XIXu5xT2HsUkdZz+adwg8HGFfQ3K5jtDvbUiO4Di9/ywHGrL88pDizZ++oTp+an+SMX/ndymUCwmHMdO7yuOx83pUx/eEMU0AvxWndwgidAqOZ8ypCwdEfvvEo6D9HwpA8wzvmOJEqAg9ySu8g4x0Hb9hSB/BANEKJ+LbPBU0lzbAJs4xt1AoshKkUGQmiH8/jJ0gdhTTLmSegHlPE0oOdXALnqDjKYh3px//fSgSWG8UqfrrIICzYYSJXRr9BSPbpNzw7gBjKjKOYI7ReIGqQRIap5+5MdjyvuDkExvGeXSlONWZAP3/AZBwJohU7QJRGU+cTVH18ELmRPNBmibW6MT/k1b0XhdkRBvyT6SB6EYv/GvhSmRNpGngRULsAlxMCGNXp7w3FfdEbTEEDdLI9TdIKRUzUesa3I461ER8cpNT7gMRhpKmYVS9ELOgCUQsa4SsulciKiLbY+AnHD8cpuhISsnxpamI84sbDq9qYJgf8wiiOBrC7Ml7M7ZECCqKoiiKoiiKoiiKoijv5AvJxlZRyNWWLwAAAABJRU5ErkJggg=="
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">
+              Noorie
+            </span>
+            <span class="tweet--author-slug">@nuradeeeen</span>
+            <span class="tweet--publish-time">20h</span>
+          </div>
+          <p class="tweet--content">You're not an introvert. You're just broke. </p>
+        </div>
+      </div>
+
+      <div class="tweet--lagg">
+        <img class="name-author-logo"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAM1BMVEXk5ueutLeqsbTn6eqpr7PJzc/j5ebf4eLZ3N2wtrnBxsjN0NLGysy6v8HT1tissra8wMNxTKO9AAAFDklEQVR4nO2d3XqDIAxAlfivoO//tEOZWzvbVTEpic252W3PF0gAIcsyRVEURVEURVEURVEURVEURVEURVEURVEURVEURflgAFL/AirAqzXO9R7XNBVcy9TbuMHmxjN6lr92cNVVLKEurVfK/zCORVvW8iUBnC02dj+Wpu0z0Y6QlaN5phcwZqjkOkK5HZyPAjkIjSO4fIdfcOwFKkJlX4zPu7Ha1tIcwR3wWxyFhRG6g4Je0YpSPDJCV8a2Sv2zd1O1x/2WMDZCwljH+clRrHfWCLGK8REMiql//2si5+DKWKcWeAGcFMzzNrXC/0TUwQ2s6+LhlcwjTMlYsUIQzPOCb7YBiyHopyLXIEKPEkI/TgeuiidK/R9FniUDOjRDpvm0RhqjMyyXNjDhCfIMYl1gGjIMIuYsnGEYRMRZOMMunaLVwpWRW008v6fYKDIzxCwVAeNSO90BJW6emelYBRF/kHpYGVaoxTDAaxOFsfP9y8hpJ4xd7gOcij7JNGQ1EYFgkPJa1jQEiYZXRaRINKxSDUW9n+FT82lSKadkiru9/4XPqSLWOekGPoY05TAvLm9orm+YWuwHoBHkZKijNBJGmeb61eL6Ff/6q7bLr7yvv3vKGhpDRjvgjGaPz+gUg6YgcvpyAR2FIZ9U6nEEyZRTovmEU32KichpGn7C17XrfyH9gK/c0CMP05HZIM2uf9sEveizKveBy9/6Qt7o89ne33D525cfcIMW6ab+TMEukQbQbu+xu7X3A9bChmWaCeAkG17bpntwXgWxHaMzGPmUaR5dQZiKqRVeUZ3047fi3nAu28h4CHxCsZAgmEH8Y27jJAhm8c+5RQzRQNVGhVFSfxOYIjp/pP7RxzjevYXVGf4eLt+BJ1vCuLuLkrgABgCGXZ2wik5uty+oBvNirI6mkzhAf4Gsb58Hcm67Jzd+KwD10BYPLL3e0MjvKrgAULnOfveF/O4N2Xb9BZom3gJes3F9X5Zze8/6Yt09b4CrqsEjUv8oFBaR2rl+6CZr2xVrp24o/WitBKuGrrpl1+bFkmK2qXTON4VpbdfLa7o7y/WdLxG7lm2Lqh2clOwTegbvc/vj2U78CwhA87Bn8G5Nk3eOb0Nsr9flz3sG78UUtue4kpv1xvjg3TMay62BMlTlP+vrOMnJsRmt/ze0jsfkPPYdAH57hK+34PeOyc8XIXu5xT2HsUkdZz+adwg8HGFfQ3K5jtDvbUiO4Di9/ywHGrL88pDizZ++oTp+an+SMX/ndymUCwmHMdO7yuOx83pUx/eEMU0AvxWndwgidAqOZ8ypCwdEfvvEo6D9HwpA8wzvmOJEqAg9ySu8g4x0Hb9hSB/BANEKJ+LbPBU0lzbAJs4xt1AoshKkUGQmiH8/jJ0gdhTTLmSegHlPE0oOdXALnqDjKYh3px//fSgSWG8UqfrrIICzYYSJXRr9BSPbpNzw7gBjKjKOYI7ReIGqQRIap5+5MdjyvuDkExvGeXSlONWZAP3/AZBwJohU7QJRGU+cTVH18ELmRPNBmibW6MT/k1b0XhdkRBvyT6SB6EYv/GvhSmRNpGngRULsAlxMCGNXp7w3FfdEbTEEDdLI9TdIKRUzUesa3I461ER8cpNT7gMRhpKmYVS9ELOgCUQsa4SsulciKiLbY+AnHD8cpuhISsnxpamI84sbDq9qYJgf8wiiOBrC7Ml7M7ZECCqKoiiKoiiKoiiKoijv5AvJxlZRyNWWLwAAAABJRU5ErkJggg=="
+          alt="Author's avatar" />
+
+        <div class="tweet-main">
+          <div class="tweet-header">
+            <span class="tweet--author-name">
+              I AM DAKE JR
+            </span>
+            <span class="tweet--author-slug">@@iamdakejr
+            </span>
+            <span class="tweet--publish-time">jul20</span>
+          </div>
+          <p class="tweet--content">If you like follow submarine boys risk waitin you no fit afford this week, your mind
+            go dey.</p>
+        </div>
+      </div>
+
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+    <aside class="layout--right-sidebar-container">
+      <div class="layout--right-sidebar">
+        <div class="search">
+          <input type="text" placeholder="search">
+        </div>
+      </div>
+      <div class="trends-for-you">
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-heading">
+            Trends for you
+          </div>
+        </div>
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Nigeria
+          </div>
+          <div class="trends-for-you-trend-name">
+            #Sporty
+          </div>
+          <div class="trends-for-you-meta-information">
+            155k posts
+          </div>
+        </div>
+
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Nigeria
+          </div>
+          <div class="trends-for-you-trend-name">
+            Rashford
+          </div>
+          <div class="trends-for-you-meta-information">
+            150k posts
+          </div>
+        </div>
+
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Nigeria
+          </div>
+          <div class="trends-for-you-trend-name">
+            #TKAMNetflix
+          </div>
+          <div class="trends-for-you-meta-information">
+            1.2k posts
+          </div>
+        </div>
+
+
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Nigeria
+          </div>
+          <div class="trends-for-you-trend-name">
+            $ENERGY
+          </div>
+          <div class="trends-for-you-meta-information">
+            6.4k posts
+          </div>
+        </div>
+
+
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Nigeria
+          </div>
+          <div class="trends-for-you-trend-name">
+            #ZenithBankOfTheYear2025
+          </div>
+          <div class="trends-for-you-meta-information">
+            2.4k posts
+          </div>
+        </div>
+
+
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Nigeria
+          </div>
+          <div class="trends-for-you-trend-name">
+            #MondayMotivation
+          </div>
+          <div class="trends-for-you-meta-information">
+            3.6k posts
+          </div>
+        </div>
+
+
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Nigeria
+          </div>
+          <div class="trends-for-you-trend-name">
+            Kenneth Okonkwo
+          </div>
+          <div class="trends-for-you-meta-information">
+            12k posts
+          </div>
+        </div>
+
+
+        <div class="trends-for-you-block">
+          <div class="trens-for-you-meta-information">
+            Trending in Canada
+          </div>
+          <div class="trends-for-you-trend-name">
+            Barella
+          </div>
+          <div class="trends-for-you-meta-information">
+            640 posts
+          </div>
+        </div>
+
+
+        <div class="who-to-follow">
+          <div class="who-to-follow-block">
+            <div class="who-to-follow--heading">
+              who to follow
+            </div>
+          </div>
+          <div class="who-to-follow-block">
+            <img src="https://pbs.twimg.com/profile_banners/769922298715537408/1726720653/600x200" alt="">
+            <div class="who-to-follow-content">
+              <div>
+                <div class="who-to-follow-author-name">
+
+                  Dear Son.
+
+                </div>
+                <div class="who-to-follow-author-slug">
+                  @DearS_o_n
+                </div>
+              </div>
+              <div class="who-to-follow-button">
+                Follow
+              </div>
+            </div>
+          </div>
+
+          <div class="who-to-follow-block">
+            <img src="https://pbs.twimg.com/profile_images/1514080173859258377/WRnGPcs2_400x400.jpg" alt="">
+            <div class="who-to-follow-content">
+              <div>
+                <div class="who-to-follow-author-name">
+                  Instablog9ja
+                </div>
+                <div class="who-to-follow-author-slug">
+                  @instablog9ja
+                </div>
+              </div>
+              <div class="who-to-follow-button">
+                Follow
+              </div>
+            </div>
+          </div>
+
+          <div class="who-to-follow-block">
+            <img src="https://pbs.twimg.com/profile_images/1317834609606987778/eE_22osi_400x400.jpg" alt="">
+            <div class="who-to-follow-content">
+              <div>
+                <div class="who-to-follow-author-name">
+                  Daniel Regha
+                </div>
+                <div class="who-to-follow-author-slug">
+                  @DanielRegha
+                </div>
+              </div>
+              <div class="who-to-follow-button">
+                Follow
+              </div>
+            </div>
+          </div>
+
+          <div class="who-to-follow-block">
+            <img src="https://pbs.twimg.com/profile_banners/769214965/1680069856/600x200" alt="">
+            <div class="who-to-follow-content">
+              <div>
+                <div class="who-to-follow-author-name">
+                  YabaLeftOnline
+                </div>
+                <div class="who-to-follow-author-slug">
+                  @yabaleftonline
+                </div>
+              </div>
+              <div class="who-to-follow-button">
+                Follow
+              </div>
+            </div>
+          </div>
+
+          <div class="who-to-follow-block">
+            <img src="https://pbs.twimg.com/profile_images/1898425694402572289/50BBN2o5_400x400.jpg" alt="">
+            <div class="who-to-follow-content">
+              <div>
+                <div class="who-to-follow-author-name">
+                  BOD
+                </div>
+                <div class="who-to-follow-author-slug">
+                  @olabode_szn
+                </div>
+              </div>
+              <div class="who-to-follow-button">
+                Follow
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,196 @@
+.sidebar-menu {
+    position: fixed;
+    
+} 
+.sidebar-menu {
+  font-size: 19px;
+  color: #000000;
+}
+
+.sidebar-menu--item {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.sidebar-menu--item .icon {
+  width: 24px;
+  height: 26px;
+  margin-right: 20px;
+  fill: currentColor;
+}
+
+.sidebar-menu--item {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 19px;
+  color: #000;
+  transition: background 0.2s ease;
+}
+
+.sidebar-menu--item:hover {
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.sidebar-menu--item .icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  fill: currentColor;
+}
+
+.sidebar-menu--item {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 19px;
+  color: #000;
+  transition: background 0.2s ease;
+}
+
+.sidebar-menu--item:hover {
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.sidebar-menu--item .icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  fill: currentColor;
+}
+
+
+ button[type="button"] {
+  width: 100%;
+    margin-top: 150px;
+    padding: 10px;
+    background-color: #34333B;
+    color: white;
+    border: none;
+    border-radius: 9999px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  button[type="button"]:hover {
+    background-color: #000000;
+  }
+
+ 
+  .allow-follow-block {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid #e1e8ed;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background-color: #ffffff;
+    max-width: 350px;
+  }
+
+  .allow-block img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 12px;
+  }
+
+  .allow-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .allow-author-name {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: #14171a;
+  }
+
+  .allow-author-slug {
+    font-size: 14px;
+    color: #657786;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .layout--left-sidebar {
+    transform: translateX(-20%);
+  }
+
+  .layout--left-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .menu-toggle {
+    display: flex;
+   position: relative;
+    top: 10px;
+    left: 10px;
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    z-index: 1100;
+    font-size: 20px;
+  }
+}
+
+

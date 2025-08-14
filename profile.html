@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      background-color: #f0f2f5;
+      color: #0f1419;
+    }
+
+    .sidebar {
+      width: 240px;
+      padding: 20px;
+      background: #fff;
+      border-right: 1px solid #ccc;
+      height: 100vh;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .sidebar nav a {
+      display: flex;
+      align-items: center;
+      padding: 12px 0;
+      color: #000;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 16px;
+    }
+
+    .sidebar nav a i {
+      margin-right: 10px;
+      font-size: 18px;
+    }
+
+    .sidebar nav a:hover {
+      background-color: #f5f8fa;
+    }
+
+    .post-btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    .main {
+      flex: 1;
+      background: #fff;
+      border-right: 1px solid #ccc;
+    }
+
+    .banner {
+      height: 150px;
+      background: #c0cbd1;
+    }
+
+    .profile-content {
+      padding: 20px;
+      position: relative;
+    }
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #00796b;
+      color: #fff;
+      font-size: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 4px solid white;
+      position: absolute;
+      top: -40px;
+    }
+
+    .edit-btn {
+      float: right;
+      padding: 6px 12px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      background: white;
+      cursor: pointer;
+    }
+
+    .username {
+      color: #555;
+      margin-top: 10px;
+    }
+
+    .stats {
+      margin-top: 10px;
+      color: #555;
+    }
+
+    .verified-banner {
+      background-color: #d1f5d3;
+      color: #000;
+      padding: 10px 20px;
+      margin: 20px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .verified-banner button {
+      background-color: #000;
+      color: #fff;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 20px;
+      margin-top: 8px;
+      cursor: pointer;
+    }
+
+    .rightbar {
+      width: 300px;
+      padding: 20px;
+    }
+
+    .suggestions h3,
+    .trending h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .suggestion {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .suggestion button {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+
+    .trending div {
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>𝕏</h2>
+    <nav>
+      <a href="#"><i class="bi bi-house-door"></i> Home</a>
+      <a href="#"><i class="bi bi-hash"></i> Explore</a>
+      <a href="#"><i class="bi bi-bell"></i> Notifications <span style="color: blue;">6</span></a>
+      <a href="#"><i class="bi bi-envelope"></i> Messages</a>
+      <a href="#"><i class="bi bi-lightbulb"></i> Grok</a>
+      <a href="#"><i class="bi bi-people"></i> Communities</a>
+      <a href="#"><i class="bi bi-person"></i> Profile</a>
+      <a href="#"><i class="bi bi-three-dots"></i> More</a>
+    </nav>
+    <button class="post-btn">Post</button>
+  </div>
+
+  <div class="main">
+    <div class="banner"></div>
+    <div class="profile-content">
+      <div class="avatar">F</div>
+      <button class="edit-btn">Edit profile</button>
+      <h2>Felix</h2>
+      <p class="username">@f210@1240</p>
+      <p class="username"><i class="bi bi-calendar3"></i> Joined January 2024</p>
+      <p class="stats">10 Following &nbsp; 8 Followers</p>
+    </div>
+
+    <div class="verified-banner">
+      <strong>You aren’t verified yet ✅</strong><br>
+      Get verified for boosted replies, analytics, ad-free browsing, and more.
+      <br><button>Get verified</button>
+    </div>
+  </div>
+
+  <div class="rightbar">
+    <div class="suggestions">
+      <h3>You might like</h3>
+      <div class="suggestion">
+        <span>SEUN<br><small>@YKoluwaseun9</small></span>
+        <button>Follow</button>
+      </div>
+      <div class="suggestion">
+        <span>LORD DAVE 👑 | FrAI<br><small>@iamdavetrippin_</small></span>
+        <button>Follow</button>
+      </div>
+      <div class="suggestion">
+        <span>fimlex<br><small>@fimlex2</small></span>
+        <button>Follow</button>
+      </div>
+    </div>
+
+    <div class="trending" style="margin-top: 20px;">
+      <h3>What’s happening</h3>
+      <div>Only on X - Trending</div>
+      <div style="color: black;">#الجيل_الاخضر</div>
+      <div style="margin-top: 10px;">Trending in Nigeria</div>
+      <div style="color: black;">#ไทยกับล้มพซา</div>
+    </div>
+  </div>
+</body>
+</html>

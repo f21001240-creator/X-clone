@@ -1,0 +1,313 @@
+.trends-for-you {
+  width: 100%;
+  max-width: 400px;
+  background-color: #f5f8fa;
+  border-radius: 12px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.trends-for-you-block {
+  padding: 12px 0;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.trends-for-you-block:last-child {
+  border-bottom: none;
+}
+
+.trens-for-you-heading {
+  font-size: 18px;
+  font-weight: bold;
+  color: #14171a;
+  margin-bottom: 8px;
+}
+
+.trens-for-you-meta-information {
+  font-size: 12px;
+  color: #657786;
+}
+
+.trends-for-you-trend-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1da1f2;
+  margin: 4px 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  word-break: break-word;
+}
+
+.trends-for-you-trend-name:hover {
+  color: #0d8ddb;
+}
+
+.who-to-follow {
+  width: 100%;
+  max-width: 400px;
+  background-color: #f5f8fa;
+  border-radius: 12px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.who-to-follow-block {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.who-to-follow-block:last-child {
+  border-bottom: none;
+}
+
+.who-to-follow--heading {
+  font-size: 18px;
+  font-weight: bold;
+  color: #14171a;
+  margin-bottom: 8px;
+}
+
+.who-to-follow-block img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+  background-color: #ccc; 
+}
+
+.who-to-follow-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+  gap: 12px;
+}
+
+.who-to-follow-author-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #14171a;
+}
+
+.who-to-follow-author-slug {
+  font-size: 13px;
+  color: #657786;
+}
+
+.who-to-follow-button {
+  background-color: #1da1f2;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.who-to-follow-button:hover {
+  background-color: #0d8ddb;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .who-to-follow {
+    padding: 12px;
+  }
+
+  .who-to-follow-block img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .who-to-follow-author-name {
+    font-size: 14px;
+  }
+
+  .who-to-follow-author-slug {
+    font-size: 12px;
+  }
+
+  .who-to-follow-button {
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .who-to-follow-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .who-to-follow-button {
+    align-self: flex-start;
+    margin-top: 6px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .trends-for-you {
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  .trens-for-you-heading {
+    font-size: 16px;
+  }
+
+  .trends-for-you-trend-name {
+    font-size: 14px;
+  }
+
+  .trens-for-you-meta-information {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .trends-for-you {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .trens-for-you-heading {
+    font-size: 15px;
+  }
+
+  .trends-for-you-trend-name {
+    font-size: 13px;
+  }
+
+  .trens-for-you-meta-information {
+    font-size: 10px;
+  }
+}
